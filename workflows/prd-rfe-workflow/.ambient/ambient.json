@@ -1,0 +1,5 @@
+{
+  "name": "PRD RFE Workflow",
+  "description": "Workflow for Product Requirements Document and Request for Enhancement processes",
+  "artifactsDir": "artifacts"
+}
